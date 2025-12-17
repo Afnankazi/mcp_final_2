@@ -8,7 +8,7 @@ import dotenv from "dotenv";
 import { fileURLToPath } from "node:url";
 import { dirname, join } from "node:path";
 import { generateCode } from "./tools/generate-code.js";
-import { checkBestPractices } from "./tools/best-practices.js"; //make sure to import this.....
+import { checkBestPractices } from "./tools/best-practices.js";
 import {autoCommitAndPush} from "./tools/github.js"
 import { cs } from "zod/locales";
 
